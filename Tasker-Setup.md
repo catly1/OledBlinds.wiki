@@ -1,4 +1,3 @@
-# Create Start Task
 1. Open Tasker, Navigate to the Tasks tab and press +
 
 ![1](https://github.com/catly1/OledBlinds/blob/5a0614ff03747cb937bb5d83997165898e071bee/images/1.jpg)
