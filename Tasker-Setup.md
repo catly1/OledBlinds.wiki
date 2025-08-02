@@ -17,7 +17,7 @@
 5. On the Action field copy:
 
 ```
-oledblinds.start
+letterboxer.start
 ```
 
 ![5](https://github.com/catly1/OledBlinds/blob/5a0614ff03747cb937bb5d83997165898e071bee/images/5.jpg)
@@ -31,7 +31,7 @@ right_left:true
 6. Repeat 1 to 6 for creating the Task to close OLEDBlinds. On Step 2, name it "Close OLEDBlinds" and on step 5 put this in the action field instead:
 
 ```
-oledblinds.stop
+letterboxer.stop
 ```
 
 7. Press Back until you get back to the same page as Step 1. Press the Profiles Tab this time and then press +.
