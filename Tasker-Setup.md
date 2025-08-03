@@ -28,6 +28,8 @@ letterboxer.start
 right_left:true
 ```
 
+* Scroll down and find the `Target` field. Set this to `Service`
+
 6. Repeat 1 to 6 for creating the Task to close OLEDBlinds. On Step 2, name it "Close OLEDBlinds" and on step 5 put this in the action field instead:
 
 ```
